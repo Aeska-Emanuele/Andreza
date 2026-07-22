@@ -3,37 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>Studio Andreza Evaristo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link 
+rel="stylesheet" 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link rel="stylesheet" href="css/style.css">
 
 </head>
 <body>
+
     <!-- Cabeçalho -->
-   
 <header>
 
     <nav>
 
-        <div class="logo">
-            Studio Andreza Evaristo
-        </div>
+    <div class="logo">
+        <img src="assets/imagens/logo.png" alt="Studio Andreza Evaristo">
+    </div>
 
 
-        <ul>
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#procedimentos">Procedimentos</a></li>
-            <li><a href="#galeria">Galeria</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
+    <div class="menu-icon">
 
-    </nav>
+        ☰
 
+    </div>
+
+
+    <ul>
+
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#procedimentos">Procedimentos</a></li>
+        <li><a href="#agendamento">Agendamento</a></li>
+        <li><a href="#contato">Contato</a></li>
+
+    </ul>
+
+</nav>
 </header>
     
-
 
     <!-- Banner Principal -->
     <section id="inicio">
@@ -53,11 +66,115 @@
     <!-- Sobre -->
     <section id="sobre">
 
+    <div class="sobre-container">
+
+        <div class="sobre-imagem">
+
+                <img src="/img/fotoandreza.png" alt="Foto Andreza">
+
+        </div>
+
+
+        <div class="sobre-texto">
+
+            <h2>
+                Sobre a Andreza
+            </h2>
+
+            <p>
+                Especialista em Podologia, Bem-estar e Estética,
+                oferecendo cuidados personalizados com técnicas
+                profissionais e um atendimento humanizado.
+            </p>
+
+            <p>
+                Cada procedimento é realizado com dedicação,
+                segurança e foco no conforto de cada cliente.
+            </p>
+
+        </div>
+
+    </div>
+
     </section>
 
 
     <!-- Procedimentos -->
     <section id="procedimentos">
+
+
+    <div class="procedimentos-container">
+
+        <h2>
+            Nossos Procedimentos
+        </h2>
+
+        <p class="subtitulo">
+            Cuidados personalizados para sua saúde, beleza e bem-estar.
+        </p>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <h3>
+                    Podologia
+                </h3>
+
+                <p>
+                    Tratamentos especializados para cuidar da saúde dos seus pés,
+                    proporcionando conforto e bem-estar.
+                </p>
+
+                <a href="#agendamento">
+                    Agendar
+                </a>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>
+                    Estética
+                </h3>
+
+                <p>
+                    Procedimentos estéticos realizados com técnicas profissionais
+                    para valorizar sua beleza.
+                </p>
+
+                <a href="#agendamento">
+                    Agendar
+                </a>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>
+                    Bem-estar
+                </h3>
+
+                <p>
+                    Massagens e cuidados corporais para relaxamento e renovação.
+                </p>
+
+                <a href="#agendamento">
+                    Agendar
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
 
     </section>
 
@@ -73,18 +190,228 @@
 
     </section>
 
+<section id="agendamento">
+
+    <div class="agendamento-container">
+
+        <h2>
+            Agende seu horário
+        </h2>
+
+        <p>
+            Escolha o procedimento e encontre o melhor horário para você.
+        </p>
+
+
+        <form>
+
+
+            <div class="campo">
+
+                <label>
+                    Nome completo
+                </label>
+
+                <input 
+                type="text" 
+                placeholder="Digite seu nome">
+
+            </div>
+
+
+
+            <div class="campo">
+
+                <label>
+                    WhatsApp
+                </label>
+
+                <input 
+                type="tel" 
+                placeholder="(31) 99999-9999">
+
+            </div>
+
+
+
+            <div class="campo">
+
+                <label>
+                    Procedimento
+                </label>
+
+                <select>
+
+                    <option>
+                        Escolha um procedimento
+                    </option>
+
+                    <option>
+                        Podologia
+                    </option>
+
+                    <option>
+                        Estética
+                    </option>
+
+                    <option>
+                        Bem-estar
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <div class="campo">
+
+                <label>
+                    Data desejada
+                </label>
+
+                <input 
+                type="date">
+
+            </div>
+
+
+
+            <div class="campo">
+
+                <label>
+                    Horário
+                </label>
+
+                <select>
+
+                    <option>
+                        Escolha o horário
+                    </option>
+
+                    <option>
+                        08:00
+                    </option>
+
+                    <option>
+                        09:00
+                    </option>
+
+                    <option>
+                        10:00
+                    </option>
+
+                    <option>
+                        14:00
+                    </option>
+
+                    <option>
+                        15:00
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <button type="submit">
+                Solicitar Agendamento
+            </button>
+
+
+        </form>
+
+    </div>
+
+
+
+</section>
 
     <!-- Contato -->
     <section id="contato">
 
+    <div class="contato-container">
+
+        <h2>
+            Entre em contato
+        </h2>
+
+        <p>
+            Ficou com alguma dúvida? Fale diretamente com o Studio Andreza Evaristo.
+        </p>
+
+
+        <div class="contato-info">
+
+
+            <div class="contato-card">
+
+                <h3>
+                    WhatsApp
+                </h3>
+
+                <p>
+                    (31) 99999-9999
+                </p>
+
+            </div>
+
+
+
+            <div class="contato-card">
+
+                <h3>
+                    Instagram
+                </h3>
+
+                <p>
+                    @studioandrezaevaristo
+                </p>
+
+            </div>
+
+
+
+            <div class="contato-card">
+
+                <h3>
+                    Horários
+                </h3>
+
+                <p>
+                    Segunda a sábado<br>
+                    08:00 às 18:00
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
     </section>
 
 
     <!-- Rodapé -->
     <footer>
 
+    <p>
+        © 2026 Studio Andreza Evaristo.
+        Todos os direitos reservados.
+    </p>
+
     </footer>
 
+<a class="whatsapp" 
+href="https://wa.me/(31) 99666-6702" 
+target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+<script src="js/script.js"></script>
 
 </body>
 </html>
