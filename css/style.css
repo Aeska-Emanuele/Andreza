@@ -55,11 +55,8 @@ nav ul li a::after {
     height:3px;
 
     background:#C08081;
-
     border-radius:20px;
-
     transition:.3s;
-
     transform:translateX(-50%);
 
 }
