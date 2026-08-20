@@ -1,4 +1,24 @@
-// Envio do formulário de agendamento via WhatsApp
+// =========================
+// MENU MOBILE
+// =========================
+
+const menuIcon = document.querySelector(".menu-icon");
+const menu = document.querySelector("#menu-principal");
+
+if (menuIcon && menu) {
+
+    menuIcon.addEventListener("click", () => {
+
+        menu.classList.toggle("active");
+
+    });
+
+}
+
+
+// =========================
+// FORMULÁRIO WHATSAPP
+// =========================
 
 const formAgendamento = document.querySelector("#form-agendamento");
 
@@ -30,46 +50,55 @@ if (formAgendamento) {
 
         const mensagemCodificada = encodeURIComponent(mensagem);
 
-        const link = `https://wa.me/${NUMERO_WHATSAPP}?text=${mensagemCodificada}`;
+        const link =
+            `https://wa.me/${NUMERO_WHATSAPP}?text=${mensagemCodificada}`;
 
         window.open(link, "_blank");
 
     });
 
-    // =========================
-// ANIMAÇÃO DOS CARDS NO MOBILE
+}
+
+
+// =========================
+// ANIMAÇÃO DOS CARDS
 // =========================
 
-const cardsAnimados = document.querySelectorAll(
-    ".card, .depoimento-card"
-);
+function animarCards() {
 
-const observador = new IntersectionObserver(
-    (entradas) => {
-
-        entradas.forEach((entrada) => {
-
-            if (entrada.isIntersecting) {
-
-                entrada.target.classList.add("aparecer");
-
-                observador.unobserve(entrada.target);
-            }
-
-        });
-
-    },
-    {
-        threshold: 0.15
+    // Só funciona no celular
+    if (window.innerWidth > 768) {
+        return;
     }
-);
 
-cardsAnimados.forEach((card, index) => {
+    const cards = document.querySelectorAll(
+        ".card, .depoimento-card"
+    );
 
-    // Pequeno atraso entre os cards
-    card.style.transitionDelay = `${index * 0.12}s`;
+    cards.forEach((card) => {
 
-    observador.observe(card);
+        const posicao = card.getBoundingClientRect();
 
-});
+        // Card entrou na tela
+        if (
+            posicao.top < window.innerHeight - 80 &&
+            posicao.bottom > 0
+        ) {
+
+            card.classList.add("aparecer");
+
+        } 
+        
+        // Card saiu da tela
+        else {
+
+            card.classList.remove("aparecer");
+
+        }
+
+    });
+
 }
+
+window.addEventListener("scroll", animarCards);
+window.addEventListener("load", animarCards);
