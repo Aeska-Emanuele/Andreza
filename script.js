@@ -1,5 +1,24 @@
-// Envio do formulário de agendamento via WhatsApp
+// ==========================================
+// MENU MOBILE
+// ==========================================
 
+const menuIcon = document.querySelector(".menu-icon");
+const menu = document.querySelector("nav ul");
+
+if (menuIcon && menu) {
+
+    menuIcon.addEventListener("click", function () {
+
+        menu.classList.toggle("menu-aberto");
+
+    });
+
+}
+
+
+// ==========================================
+// ENVIO DO FORMULÁRIO VIA WHATSAPP
+// ==========================================
 
 const formAgendamento = document.querySelector("#form-agendamento");
 
@@ -31,14 +50,19 @@ if (formAgendamento) {
 
         const mensagemCodificada = encodeURIComponent(mensagem);
 
-        const link = `https://wa.me/${NUMERO_WHATSAPP}?text=${mensagemCodificada}`;
+        const link =
+            `https://wa.me/${NUMERO_WHATSAPP}?text=${mensagemCodificada}`;
 
         window.open(link, "_blank");
 
     });
 
+}
+
+
+// ==========================================
 // ANIMAÇÃO DOS CARDS NO CELULAR
-// 
+// ==========================================
 
 function animarCards() {
 
@@ -75,4 +99,3 @@ function animarCards() {
 
 window.addEventListener("scroll", animarCards);
 window.addEventListener("load", animarCards);
-}
