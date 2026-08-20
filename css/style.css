@@ -791,19 +791,19 @@ form button:hover {
     form {
         padding: 25px;
     }
-
-}
-/* ANIMAÇÃO DOS CARDS */
-
+    
 .card,
-.depoimento-card {
+.depoimento-card,
+.contato-card {
     opacity: 0;
     transform: translateY(40px);
-    transition: all 0.8s ease;
+    transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
 .card.aparecer,
-.depoimento-card.aparecer {
+.depoimento-card.aparecer,
+.contato-card.aparecer {
     opacity: 1;
     transform: translateY(0);
+}
 }
