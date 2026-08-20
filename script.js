@@ -1,5 +1,7 @@
 // Envio do formulário de agendamento via WhatsApp
 
+console.log("VERSÃO NOVA DO SITE - ANIMAÇÃO CARDS");
+
 const formAgendamento = document.querySelector("#form-agendamento");
 
 const NUMERO_WHATSAPP = "5531996666702";
