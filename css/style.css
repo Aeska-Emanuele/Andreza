@@ -717,6 +717,34 @@ form button:hover {
     z-index: 3;
 }
 
+/* =========================
+   ANIMAÇÃO DOS CARDS NO MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .card,
+    .depoimento-card {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+            opacity 0.7s ease,
+            transform 0.7s ease;
+    }
+
+    .card.aparecer,
+    .depoimento-card.aparecer {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Efeito ao tocar no card */
+    .card:active,
+    .depoimento-card:active {
+        transform: scale(0.97);
+    }
+
+}
 
 @media (max-width: 768px) {
 

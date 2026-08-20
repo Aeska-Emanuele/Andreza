@@ -35,4 +35,41 @@ if (formAgendamento) {
         window.open(link, "_blank");
 
     });
+
+    // =========================
+// ANIMAÇÃO DOS CARDS NO MOBILE
+// =========================
+
+const cardsAnimados = document.querySelectorAll(
+    ".card, .depoimento-card"
+);
+
+const observador = new IntersectionObserver(
+    (entradas) => {
+
+        entradas.forEach((entrada) => {
+
+            if (entrada.isIntersecting) {
+
+                entrada.target.classList.add("aparecer");
+
+                observador.unobserve(entrada.target);
+            }
+
+        });
+
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+cardsAnimados.forEach((card, index) => {
+
+    // Pequeno atraso entre os cards
+    card.style.transitionDelay = `${index * 0.12}s`;
+
+    observador.observe(card);
+
+});
 }
