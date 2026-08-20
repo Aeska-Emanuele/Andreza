@@ -1,3 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* FOCO VISÍVEL PARA ACESSIBILIDADE */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #005F6A;
+    outline-offset: 2px;
+}
+
 /* MENU */
 
 header {
@@ -5,12 +24,11 @@ header {
     position: fixed;
     top: 0;
     left: 0;
-    background-color: rgba(245,245,220,0.95);
+    background-color: #e9d1d1;
     z-index: 1000;
     padding: 1px;
-     border-radius: 0 0 25px 25px;
-      overflow: hidden;
-
+    border-radius: 0 0 25px 25px;
+    overflow: hidden;
 }
 
 nav {
@@ -20,12 +38,13 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 15px;
+    position: relative;
+    z-index: 2;
 }
 
 .header-bg {
     position: absolute;
     inset: 0;
-    background-image: url("../imagens/imagemfundo.jpeg");
     background-size: cover;
     background-position: center;
     opacity: .30;
@@ -35,37 +54,33 @@ nav {
 nav ul {
     display: flex;
     gap: 30px;
+    list-style: none;
 }
 
 nav ul li a {
-
-   position:relative;
-    text-decoration:none;
-
+    position: relative;
+    text-decoration: none;
+    color: #005F6A;
+    font-weight: 500;
 }
 
 nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
 
-    content:"";
-    position:absolute;
-    left:50%;
-    bottom:-6px;
+    width: 0;
+    height: 3px;
 
-    width:0;
-    height:3px;
-
-    background:#C08081;
-    border-radius:20px;
-    transition:.3s;
-    transform:translateX(-50%);
-
+    background: #C08081;
+    border-radius: 20px;
+    transition: .3s;
+    transform: translateX(-50%);
 }
 
-
-nav ul li a:hover::after{
-
-    width:80%;
-
+nav ul li a:hover::after {
+    width: 80%;
 }
 
 /* BANNER */
@@ -82,7 +97,7 @@ nav ul li a:hover::after{
         rgba(0,95,106,0.55),
         rgba(0,95,106,0.55)
     ),
-    url("../assets/imagens/procedimento.jpg");
+    url("../imagens/procedimento.jpg");
 
     background-size: cover;
     background-position: center;
@@ -96,11 +111,10 @@ nav ul li a:hover::after{
 }
 
 .banner {
-
     text-align: center;
     color: white;
     max-width: 700px;
-
+    padding: 0 20px;
 }
 
 .banner h1 {
@@ -114,7 +128,6 @@ nav ul li a:hover::after{
 }
 
 .banner a {
-
     display: inline-block;
     padding: 15px 35px;
     background-color: #C08081;
@@ -122,7 +135,7 @@ nav ul li a:hover::after{
     color: white;
     font-weight: bold;
     transition: 0.3s;
-
+    text-decoration: none;
 }
 
 .banner a:hover {
@@ -137,13 +150,11 @@ nav ul li a:hover::after{
 }
 
 .sobre-container {
-
     max-width: 1200px;
     margin: auto;
     display: flex;
     align-items: center;
     gap: 60px;
-
 }
 
 .sobre-imagem {
@@ -151,12 +162,12 @@ nav ul li a:hover::after{
 }
 
 .sobre-imagem img {
-
     width: 100%;
     max-width: 450px;
     border-radius: 30px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-
+    display: block;
+    margin: auto;
 }
 
 .sobre-texto {
@@ -164,201 +175,194 @@ nav ul li a:hover::after{
 }
 
 .sobre-texto h2 {
-
     font-size: 38px;
     color: #005F6A;
     margin-bottom: 25px;
-
 }
 
 .sobre-texto p {
-
     font-size: 18px;
     line-height: 1.8;
     color: #586648;
     margin-bottom: 20px;
-
 }
 
 /* PROCEDIMENTOS */
 
 #procedimentos {
-
     padding: 100px 20px;
     background-color: white;
-
 }
 
-
-
 .procedimentos-container {
-
     max-width: 1200px;
     margin: auto;
     text-align: center;
-
 }
 
-
-
 .procedimentos-container h2 {
-
     font-size: 38px;
     color: #005F6A;
     margin-bottom: 15px;
-
 }
 
-
-
 .subtitulo {
-
     color: #586648;
     font-size: 18px;
     margin-bottom: 50px;
-
 }
 
-
-
 .cards {
-
     display: flex;
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
-
 }
 
-
-
 .card {
-
     background-color: #F5F5DC;
     width: 320px;
     padding: 35px 25px;
     border-radius: 25px;
     text-align: center;
     transition: 0.3s;
-
 }
-
-
 
 .card:hover {
-
     transform: translateY(-10px);
-
 }
 
-
-
 .card h3 {
-
     color: #005F6A;
     font-size: 25px;
     margin-bottom: 20px;
-
 }
 
-
-
 .card p {
-
     color: #586648;
     line-height: 1.6;
     margin-bottom: 25px;
-
 }
 
-
-
 .card a {
-
     display: inline-block;
     background-color: #C08081;
     color: white;
     padding: 12px 30px;
     border-radius: 25px;
     font-weight: bold;
+    text-decoration: none;
+}
 
+/* DEPOIMENTOS */
+
+#depoimentos {
+    padding: 100px 20px;
+    background-color: #F5F5DC;
+}
+
+.depoimentos-container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.depoimentos-container h2 {
+    font-size: 38px;
+    color: #005F6A;
+    margin-bottom: 15px;
+}
+
+.depoimentos-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.depoimento-card {
+    background-color: white;
+    width: 320px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.depoimento-card i {
+    color: #C08081;
+    font-size: 22px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.depoimento-card p {
+    color: #586648;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.depoimento-card span {
+    color: #005F6A;
+    font-weight: 600;
+    font-size: 14px;
 }
 
 /* AGENDAMENTO */
 
 #agendamento {
-
     padding: 100px 20px;
     background-color: #F5F5DC;
-
 }
 
-
 .agendamento-container {
-
     max-width: 700px;
     margin: auto;
     text-align: center;
-
 }
 
-
-
 .agendamento-container h2 {
-
     color: #005F6A;
     font-size: 38px;
     margin-bottom: 15px;
-
 }
 
-
-
 .agendamento-container p {
-
     color: #586648;
     margin-bottom: 40px;
-
 }
 
 form {
-
     background: white;
     padding: 40px;
     border-radius: 30px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-
 }
 
 .campo {
-
     text-align: left;
     margin-bottom: 20px;
-
 }
 
 .campo label {
-
     display: block;
     margin-bottom: 8px;
     color: #586648;
     font-weight: bold;
-
 }
 
 .campo input,
 .campo select {
-
     width: 100%;
     padding: 15px;
     border-radius: 12px;
     border: 1px solid #ddd;
     font-size: 16px;
-
 }
 
 form button {
-
     width: 100%;
     padding: 15px;
     border: none;
@@ -373,36 +377,27 @@ form button {
 /* CONTATO */
 
 #contato {
-
     padding: 100px 20px;
     background-color: white;
-
 }
 
 .contato-container {
-
     max-width: 1200px;
     margin: auto;
     text-align: center;
-
 }
 
 .contato-container h2 {
-
     font-size: 38px;
     color: #005F6A;
     margin-bottom: 15px;
-
 }
 
 .contato-container p {
-
     color: #586648;
-
 }
 
 .contato-info {
-
     display: flex;
     justify-content: center;
     gap: 30px;
@@ -411,7 +406,6 @@ form button {
 }
 
 .contato-card {
-
     background-color: #F5F5DC;
     padding: 30px;
     width: 300px;
@@ -419,14 +413,12 @@ form button {
 }
 
 .contato-card h3 {
-
     color: #005F6A;
     margin-bottom: 15px;
 }
 
 /* RODAPÉ */
 footer {
-
     background-color: #005F6A;
     color: white;
     padding: 25px;
@@ -436,9 +428,7 @@ footer {
 /* TIPOGRAFIA PREMIUM */
 h1,
 h2 {
-
     font-family: 'Playfair Display', serif;
-
 }
 
 p,
@@ -446,30 +436,24 @@ a,
 input,
 select,
 button {
-
     font-family: 'Poppins', sans-serif;
-
 }
 
 .banner a,
 .card a,
 form button {
-
     transition: all 0.3s ease;
-
 }
 
 .banner a:hover,
 .card a:hover,
 form button:hover {
-
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 }
 
-/* BOTÃO WHATSAPP */
+/* BOTÃO WHATSAPP FLUTUANTE */
 .whatsapp {
-
     position: fixed;
     bottom: 25px;
     right: 25px;
@@ -485,6 +469,7 @@ form button:hover {
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
     z-index: 999;
     transition: 0.3s;
+    text-decoration: none;
 }
 
 .whatsapp:hover {
@@ -493,17 +478,18 @@ form button:hover {
 
 /* MENU MOBILE */
 .menu-icon {
-
     display: none;
-    font-size: 30px;
+    font-size: 26px;
     color: #005F6A;
     cursor: pointer;
+    background: none;
+    border: none;
+    padding: 8px;
 }
 
 @media(max-width:768px) {
 
-
-    #inicio{
+    #inicio {
         padding-top: 100px;
     }
 
@@ -511,19 +497,15 @@ form button:hover {
         padding: 15px 20px;
     }
 
-
     .logo img {
         width: 90px;
     }
-
 
     .menu-icon {
         display: block;
     }
 
-
     nav ul {
-
         display: none;
         position: absolute;
         top: 70px;
@@ -534,52 +516,36 @@ form button:hover {
         text-align: center;
         padding: 30px;
         gap: 20px;
-
     }
-
 
     nav ul.active {
-
         display: flex;
-
     }
-
 
     .sobre-container {
-
         flex-direction: column;
         text-align: center;
-
     }
-
 
     .sobre-imagem img {
-
         max-width: 350px;
-
     }
-
 
     .cards {
-
         flex-direction: column;
         align-items: center;
-
     }
-
 
     .card {
-
         width: 90%;
-
     }
 
+    .depoimento-card {
+        width: 90%;
+    }
 
     form {
-
         padding: 25px;
-
     }
-
 
 }
