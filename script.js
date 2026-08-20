@@ -1,6 +1,5 @@
 // Envio do formulário de agendamento via WhatsApp
 
-console.log("VERSÃO NOVA DO SITE - ANIMAÇÃO CARDS");
 
 const formAgendamento = document.querySelector("#form-agendamento");
 
@@ -37,9 +36,9 @@ if (formAgendamento) {
         window.open(link, "_blank");
 
     });
-// =========================
+
 // ANIMAÇÃO DOS CARDS NO CELULAR
-// =========================
+// 
 
 function animarCards() {
 
