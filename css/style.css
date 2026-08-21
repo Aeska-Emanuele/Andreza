@@ -34,26 +34,19 @@ header {
     position: fixed;
     top: 0;
     left: 0;
-
     background-color: #F5F5DC;
-
     z-index: 1000;
-
     padding: 1px;
-
     border-radius: 0 0 25px 25px;
 }
 
 nav {
     max-width: 1200px;
     margin: auto;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 15px;
-
     position: relative;
     z-index: 2;
 }
@@ -64,7 +57,6 @@ nav {
 .header-bg {
     position: absolute;
     inset: 0;
-
     background-image: url("../imagens/imagemfundo.jpeg");
     background-size: cover;
     background-position: center;
@@ -79,7 +71,6 @@ nav {
 .logo {
     position: relative;
     z-index: 3;
-
     display: flex;
     align-items: center;
 }
@@ -98,40 +89,28 @@ nav {
 nav ul {
     display: flex;
     gap: 30px;
-
     list-style: none;
-
     position: relative;
     z-index: 3;
 }
 
 nav ul li a {
     position: relative;
-
     text-decoration: none;
-
     color: #005F6A;
-
     font-weight: 500;
 }
 
 nav ul li a::after {
     content: "";
-
     position: absolute;
-
     left: 50%;
     bottom: -6px;
-
     width: 0;
     height: 3px;
-
     background: #C08081;
-
     border-radius: 20px;
-
     transition: 0.3s;
-
     transform: translateX(-50%);
 }
 
@@ -140,9 +119,7 @@ nav ul li a:hover::after {
 }
 
 
-/* =========================
-   BANNER
-========================= */
+/* BANNER */
 
 #inicio {
     min-height: 100vh;
@@ -150,7 +127,6 @@ nav ul li a:hover::after {
     display: flex;
     align-items: center;
     justify-content: center;
-
     background:
         linear-gradient(
             rgba(0, 95, 106, 0.55),
@@ -160,47 +136,34 @@ nav ul li a:hover::after {
 
     background-size: cover;
     background-position: center;
-
     padding-top: 120px;
 }
 
 .banner {
     text-align: center;
-
     color: white;
-
     max-width: 700px;
-
     padding: 0 20px;
 }
 
 .banner h1 {
     font-size: 48px;
-
     margin-bottom: 20px;
 }
 
 .banner p {
     font-size: 20px;
-
     margin-bottom: 35px;
 }
 
 .banner a {
     display: inline-block;
-
     padding: 15px 35px;
-
     background-color: #C08081;
-
     border-radius: 30px;
-
     color: white;
-
     font-weight: bold;
-
     transition: 0.3s;
-
     text-decoration: none;
 }
 
@@ -209,9 +172,7 @@ nav ul li a:hover::after {
 }
 
 
-/* =========================
-   SOBRE
-========================= */
+/* SOBRE */
 
 #sobre {
     padding: 100px 20px;
@@ -222,12 +183,9 @@ nav ul li a:hover::after {
 
 .sobre-container {
     max-width: 1200px;
-
     margin: auto;
-
     display: flex;
     align-items: center;
-
     gap: 60px;
 }
 
@@ -237,15 +195,10 @@ nav ul li a:hover::after {
 
 .sobre-imagem img {
     width: 100%;
-
     max-width: 450px;
-
     border-radius: 30px;
-
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-
     display: block;
-
     margin: auto;
 }
 
@@ -255,26 +208,19 @@ nav ul li a:hover::after {
 
 .sobre-texto h2 {
     font-size: 38px;
-
     color: #005F6A;
-
     margin-bottom: 25px;
 }
 
 .sobre-texto p {
     font-size: 18px;
-
     line-height: 1.8;
-
     color: #586648;
-
     margin-bottom: 20px;
 }
 
 
-/* =========================
-   PROCEDIMENTOS
-========================= */
+/* PROCEDIMENTOS*/
 
 #procedimentos {
     padding: 100px 20px;
@@ -285,49 +231,35 @@ nav ul li a:hover::after {
 
 .procedimentos-container {
     max-width: 1200px;
-
     margin: auto;
-
     text-align: center;
 }
 
 .procedimentos-container h2 {
     font-size: 38px;
-
     color: #005F6A;
-
     margin-bottom: 15px;
 }
 
 .subtitulo {
     color: #586648;
-
     font-size: 18px;
-
     margin-bottom: 50px;
 }
 
 .cards {
     display: flex;
-
     justify-content: center;
-
     gap: 30px;
-
     flex-wrap: wrap;
 }
 
 .card {
     background-color: #F5F5DC;
-
     width: 320px;
-
     padding: 35px 25px;
-
     border-radius: 25px;
-
     text-align: center;
-
     transition: 0.3s;
 }
 
@@ -337,121 +269,87 @@ nav ul li a:hover::after {
 
 .card h3 {
     color: #005F6A;
-
     font-size: 25px;
-
     margin-bottom: 20px;
 }
 
 .card p {
     color: #586648;
-
     line-height: 1.6;
-
     margin-bottom: 25px;
 }
 
 .card a {
     display: inline-block;
-
     background-color: #C08081;
-
     color: white;
-
     padding: 12px 30px;
-
     border-radius: 25px;
-
     font-weight: bold;
-
     text-decoration: none;
 }
 
 
-/* =========================
-   DEPOIMENTOS
-========================= */
+/* DEPOIMENTOS */
 
 #depoimentos {
     padding: 100px 20px;
- background-image: url("../imagens/fundo-section.jpg");
+    background-image: url("../imagens/fundo-section.jpg");
     background-color: #F5F5DC;
 }
 
 .depoimentos-container {
     max-width: 1200px;
-
     margin: auto;
-
     text-align: center;
 }
 
 .depoimentos-container h2 {
     font-size: 38px;
-
     color: #005F6A;
-
     margin-bottom: 15px;
 }
 
 .depoimentos-cards {
     display: flex;
-
     justify-content: center;
-
     gap: 30px;
-
     flex-wrap: wrap;
-
     margin-top: 40px;
 }
 
+
 .depoimento-card {
     background-color: white;
-
     width: 320px;
-
     padding: 35px 25px;
-
     border-radius: 25px;
-
     text-align: left;
-
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
 .depoimento-card i {
     color: #C08081;
-
     font-size: 22px;
-
     margin-bottom: 15px;
-
     display: block;
 }
 
 .depoimento-card p {
     color: #586648;
-
     line-height: 1.6;
-
     margin-bottom: 20px;
-
     font-style: italic;
 }
 
 .depoimento-card span {
     color: #005F6A;
-
     font-weight: 600;
-
     font-size: 14px;
 }
 
 
-/* =========================
-   AGENDAMENTO
-========================= */
+/*AGENDAMENTO*/
 
 #agendamento {
     padding: 100px 20px;
@@ -478,7 +376,7 @@ nav ul li a:hover::after {
 }
 
 form {
-    background: rgb(248, 244, 244);
+    background: white;
     padding: 40px;
     border-radius: 30px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
@@ -486,57 +384,39 @@ form {
 
 .campo {
     text-align: left;
-
     margin-bottom: 20px;
 }
 
 .campo label {
     display: block;
-
     margin-bottom: 8px;
-
     color: #586648;
-
     font-weight: bold;
 }
 
 .campo input,
 .campo select {
     width: 100%;
-
     padding: 15px;
-
     border-radius: 12px;
-
     border: 1px solid #ddd;
-
     font-size: 16px;
 }
 
 form button {
     width: 100%;
-
     padding: 15px;
-
     border: none;
-
     border-radius: 30px;
-
-    background-color: #C08081;
-
+    background-color: white;
     color: white;
-
     font-size: 17px;
-
     font-weight: bold;
-
     cursor: pointer;
 }
 
 
-/* =========================
-   CONTATO
-========================= */
+/*CONTATO*/
 
 #contato {
     padding: 100px 20px;
@@ -573,8 +453,12 @@ background-image: url("../imagens/fundo-section.jpg");
     padding: 30px;
     width: 300px;
     border-radius: 25px;
+    transition: 0.3s;
 }
 
+.contato-card:hover {
+    transform: translateY(-10px);
+}
 .contato-card h3 {
     color: #005F6A;
     margin-bottom: 15px;
@@ -585,24 +469,17 @@ background-image: url("../imagens/fundo-section.jpg");
     text-decoration: none;
 }
 
-/* =========================
-   RODAPÉ
-========================= */
+/*RODAPÉ*/
 
 footer {
     background-color: #005F6A;
-
     color: white;
-
     padding: 25px;
-
     text-align: center;
 }
 
 
-/* =========================
-   TIPOGRAFIA
-========================= */
+/*TIPOGRAFIA*/
 
 h1,
 h2 {
@@ -618,9 +495,7 @@ button {
 }
 
 
-/* =========================
-   ANIMAÇÕES DOS BOTÕES
-========================= */
+/*ANIMAÇÕES DOS BOTÕES*/
 
 .banner a,
 .card a,
@@ -632,43 +507,28 @@ form button {
 .card a:hover,
 form button:hover {
     transform: translateY(-3px);
-
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 
-/* =========================
-   BOTÃO WHATSAPP
-========================= */
+/*BOTÃO WHATSAPP*/
 
 .whatsapp {
     position: fixed;
-
     bottom: 25px;
     right: 25px;
-
     width: 60px;
     height: 60px;
-
     background-color: #25D366;
-
     color: white;
-
     border-radius: 50%;
-
     display: flex;
-
     align-items: center;
     justify-content: center;
-
     font-size: 32px;
-
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-
     z-index: 999;
-
     transition: 0.3s;
-
     text-decoration: none;
 }
 
@@ -677,27 +537,17 @@ form button:hover {
 }
 
 
-/* =========================
-   MENU MOBILE
-========================= */
+/*MENU MOBILE*/
 
 .menu-icon {
     display: none;
-
     font-size: 26px;
-
     color: #005F6A;
-
     cursor: pointer;
-
     background: none;
-
     border: none;
-
     padding: 8px;
-
     position: relative;
-
     z-index: 3;
 }
 
@@ -723,24 +573,15 @@ form button:hover {
 
     nav ul {
         display: none;
-
         position: absolute;
-
         top: 70px;
         left: 0;
-
         width: 100%;
-
         background-color: #F5F5DC;
-
         flex-direction: column;
-
         text-align: center;
-
         padding: 30px;
-
         gap: 20px;
-
         z-index: 4;
     }
 
@@ -750,7 +591,6 @@ form button:hover {
 
     .sobre-container {
         flex-direction: column;
-
         text-align: center;
     }
 
@@ -760,7 +600,6 @@ form button:hover {
 
     .cards {
         flex-direction: column;
-
         align-items: center;
     }
 

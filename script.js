@@ -9,7 +9,7 @@ if (menuIcon && menu) {
 
     menuIcon.addEventListener("click", function () {
 
-        menu.classList.toggle("menu-aberto");
+        menu.classList.toggle("active");
 
     });
 
