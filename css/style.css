@@ -399,7 +399,7 @@ form {
     width: 100%;
     padding: 15px;
     border-radius: 12px;
-    border: 1px solid #ddd;
+    border: 1px solid #C08081;
     font-size: 16px;
 }
 
@@ -408,7 +408,7 @@ form button {
     padding: 15px;
     border: none;
     border-radius: 30px;
-    background-color: white;
+    background-color: #C08081;
     color: white;
     font-size: 17px;
     font-weight: bold;
@@ -473,8 +473,11 @@ background-image: url("../imagens/fundo-section.jpg");
 
 footer {
     background-color: #005F6A;
+
     color: white;
+
     padding: 25px;
+
     text-align: center;
 }
 
@@ -537,7 +540,7 @@ form button:hover {
 }
 
 
-/*MENU MOBILE*/
+/* MENU MOBILE*/
 
 .menu-icon {
     display: none;
