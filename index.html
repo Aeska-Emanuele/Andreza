@@ -4,13 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Studio Andreza Evaristo</title>
+    <title>Studio Andreza Evaristo | Podologia, Estética e Bem-estar</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link 
-rel="stylesheet" 
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- SEO básico -->
+    <meta name="description" content="Studio Andreza Evaristo — especialista em Podologia, Estética e tratamentos personalizados, com atendimento humanizado e técnicas profissionais. Agende seu horário.">
+    <meta name="theme-color" content="#005F6A">
+
+    <!-- Open Graph (preview ao compartilhar no WhatsApp/Instagram) -->
+    <meta property="og:title" content="Studio Andreza Evaristo">
+    <meta property="og:description" content="Especialista em Podologia, Estética e tratamentos personalizados.">
+    <meta property="og:image" content="imagens/fotoandreza.jpeg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Favicon (troque pelo arquivo real quando tiver) -->
+    <link rel="icon" type="image/png" href="imagens/favicon-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -19,27 +35,26 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     <!-- Cabeçalho -->
 <header>
-    <div class= "header-bg"></div>
-      
+    <div class="header-bg"></div>
+
     <nav>
 
     <div class="logo">
-       <img src="imagens/logocircular-rosa.png.png" alt="Studio Andreza Evaristo">
+       <img src="imagens/logocircular-redimensionada.png" alt="Studio Andreza Evaristo">
     </div>
 
 
-    <div class="menu-icon">
-
-        ☰
-
-    </div>
+    <button class="menu-icon" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <i class="fa-solid fa-bars"></i>
+    </button>
 
 
-    <ul>
+    <ul id="menu-principal">
 
         <li><a href="#inicio">Início</a></li>
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#procedimentos">Procedimentos</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
         <li><a href="#agendamento">Agendamento</a></li>
         <li><a href="#contato">Contato</a></li>
 
@@ -47,7 +62,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </nav>
 </header>
-    
+
 
     <!-- Banner Principal -->
     <section id="inicio">
@@ -70,7 +85,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     <div class="sobre-container">
 
         <div class="sobre-imagem">
-               <img src="imagens/fotoandreza.jpeg" alt="Foto Andreza">
+               <img src="imagens/fotoandreza.jpeg" alt="Andreza Evaristo, especialista em podologia e estética" loading="lazy">
         </div>
 
 
@@ -92,10 +107,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             </p>
 
         </div>
-
     </div>
-
-    </section>
+ </section>
 
 
     <!-- Procedimentos -->
@@ -169,7 +182,43 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 </a>
 
             </div>
+        </div>
+    </div>
+    </section>
 
+
+    <!-- Depoimentos -->
+    <section id="depoimentos">
+
+    <div class="depoimentos-container">
+
+        <h2>
+            O que dizem nossas clientes
+        </h2>
+
+        <p class="subtitulo">
+            A confiança de quem já passou pelo Studio.
+        </p>
+
+        <div class="depoimentos-cards">
+
+            <div class="depoimento-card">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>"Atendimento maravilhoso, super atenciosa e cuidadosa com cada detalhe. Recomendo demais!"</p>
+                <span>— Aeska Santos</span>
+            </div>
+
+            <div class="depoimento-card">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>"Fiz podologia e o resultado foi excelente. Ambiente limpo, organizado e muito profissional."</p>
+                <span>— Isabelle Melo</span>
+            </div>
+
+            <div class="depoimento-card">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>"Me senti muito bem cuidada. A Andreza explica tudo com calma e cuidado."</p>
+                <span>— Bárbara Martins</span>
+            </div>
 
         </div>
 
@@ -177,17 +226,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     </section>
 
-
-    <!-- Galeria -->
-    <section id="galeria">
-
-    </section>
-
-
-    <!-- Depoimentos -->
-    <section id="depoimentos">
-
-    </section>
 
 <section id="agendamento">
 
@@ -202,18 +240,21 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         </p>
 
 
-        <form>
+        <form id="form-agendamento">
 
 
             <div class="campo">
 
-                <label>
+                <label for="nome">
                     Nome completo
                 </label>
 
-                <input 
-                type="text" 
-                placeholder="Digite seu nome">
+                <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome"
+                required>
 
             </div>
 
@@ -221,13 +262,16 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
             <div class="campo">
 
-                <label>
+                <label for="whatsapp">
                     WhatsApp
                 </label>
 
-                <input 
-                type="tel" 
-                placeholder="(31) 99999-9999">
+                <input
+                type="tel"
+                id="whatsapp"
+                name="whatsapp"
+                placeholder="(31) 9 9999-9999"
+                required>
 
             </div>
 
@@ -235,42 +279,44 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
             <div class="campo">
 
-                <label>
+                <label for="procedimento">
                     Procedimento
                 </label>
 
-                <select>
+                <select id="procedimento" name="procedimento" required>
 
-                    <option>
+                    <option value="" selected disabled>
                         Escolha um procedimento
                     </option>
 
-                    <option>
+                    <option value="Podologia">
                         Podologia
                     </option>
 
-                    <option>
+                    <option value="Estética">
                         Estética
                     </option>
 
-                    <option>
+                    <option value="Bem-estar">
                         Bem-estar
                     </option>
 
                 </select>
-
             </div>
 
 
 
             <div class="campo">
 
-                <label>
+                <label for="data">
                     Data desejada
                 </label>
 
-                <input 
-                type="date">
+                <input
+                type="date"
+                id="data"
+                name="data"
+                required>
 
             </div>
 
@@ -278,48 +324,43 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
             <div class="campo">
 
-                <label>
+                <label for="horario">
                     Horário
                 </label>
 
-                <select>
+                <select id="horario" name="horario" required>
 
-                    <option>
+                    <option value="" selected disabled>
                         Escolha o horário
                     </option>
 
-                    <option>
+                    <option value="08:00">
                         08:00
                     </option>
 
-                    <option>
+                    <option value="09:00">
                         09:00
                     </option>
 
-                    <option>
+                    <option value="10:00">
                         10:00
                     </option>
 
-                    <option>
+                    <option value="14:00">
                         14:00
                     </option>
 
-                    <option>
+                    <option value="15:00">
                         15:00
                     </option>
-
                 </select>
-
             </div>
 
 
             <button type="submit">
                 Solicitar Agendamento
             </button>
-
-
         </form>
-
     </div>
 
 
@@ -350,7 +391,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 </h3>
 
                 <p>
-                    (31) 99999-9999
+                    (31) 99666-6702
                 </p>
 
             </div>
@@ -363,9 +404,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                     Instagram
                 </h3>
 
-                <p>
-                    @studioandrezaevaristo
-                </p>
+               <p>
+                   <a href="https://www.instagram.com/studioandrezaevaristo/" target="_blank">
+                 @studioandrezaevaristo
+                   </a>
+               </p>
 
             </div>
 
@@ -381,10 +424,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                     Segunda a sábado<br>
                     08:00 às 18:00
                 </p>
-
             </div>
-
-
         </div>
 
 
@@ -402,9 +442,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     </footer>
 
-<a class="whatsapp" 
-href="https://wa.me/(31) 99666-6702" 
-target="_blank">
+<a class="whatsapp"
+href="https://wa.me/5531996666702"
+target="_blank"
+rel="noopener noreferrer"
+aria-label="Falar no WhatsApp">
 
     <i class="fa-brands fa-whatsapp"></i>
 
